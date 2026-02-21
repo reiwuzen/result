@@ -1,6 +1,6 @@
 {
   "name": "@reiwuzen/result",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A lightweight, zero-dependency TypeScript Result type for explicit, type-safe error handling — no exceptions needed.",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
