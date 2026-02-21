@@ -1,0 +1,20 @@
+{
+  "name": "@reiwuzen/result",
+  "version": "1.0.0",
+  "description": "A lightweight, zero-dependency TypeScript Result type for explicit, type-safe error handling — no exceptions needed.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "author": "Rei WuZen",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
